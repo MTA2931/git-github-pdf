@@ -5,7 +5,7 @@
 
 **نویسنده:** MTA · [github.com/MTA2931](https://github.com/MTA2931/)
 
-[📥 دانلود PDF](./Git-GitHub-Guide-MTA.pdf)
+[📥 دانلود PDF](https://github.com/MTA2931/git-github-pdf/blob/main/Git%20%26%20Github%20-%20MTA2931.pdf)
 
 
 ---
